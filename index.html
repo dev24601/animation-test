@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>BETANDYOU - Gates of Olympus</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- Background -->
+        <div class="background">
+            <img src="images/background.png" alt="Background" class="bg-image">
+        </div>
+
+        <!-- Header with Logo -->
+        <header class="header">
+            <div class="logo-container">
+                <img src="images/logo.svg" alt="BETANDYOU" class="logo">
+            </div>
+        </header>
+
+        <!-- Character -->
+        <div class="character-container">
+            <div class="character-glow"></div>
+            <img src="images/character.png" alt="Zeus" class="character">
+        </div>
+
+        <!-- Interactive Container -->
+        <div class="interactive-container">
+            <!-- CTA Message -->
+            <div class="cta-message">
+                <span>Spin to get a bonus</span>
+            </div>
+
+            <!-- Reel Container -->
+            <div class="reel-container">
+                <img src="images/reel-base.png" alt="Reel Base" class="reel-base">
+                
+                <!-- Symbols Grid -->
+                <div class="symbols-container">
+                    <div class="reel-column" data-column="0">
+                        <div class="reel-strip">
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_4_green.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_3_yellow.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_hv_2.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_4_green.png" alt="symbol"></div>
+                        </div>
+                    </div>
+                    <div class="reel-column" data-column="1">
+                        <div class="reel-strip">
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_wild_win.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_2_purple.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_hv3.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_1_orange.png" alt="symbol"></div>
+                        </div>
+                    </div>
+                    <div class="reel-column" data-column="2">
+                        <div class="reel-strip">
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_5_blue.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_hv1.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_3_yellow.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_wild_win.png" alt="symbol"></div>
+                        </div>
+                    </div>
+                    <div class="reel-column" data-column="3">
+                        <div class="reel-strip">
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_hv4.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_1_orange.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_2_purple.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_5_blue.png" alt="symbol"></div>
+                        </div>
+                    </div>
+                    <div class="reel-column" data-column="4">
+                        <div class="reel-strip">
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_wild_win.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_hv1.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_3_yellow.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_wild_win.png" alt="symbol"></div>
+                        </div>
+                    </div>
+                    <div class="reel-column" data-column="5">
+                        <div class="reel-strip">
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_hv1.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_2_purple.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_lv_3_yellow.png" alt="symbol"></div>
+                            <div class="symbol-wrapper"><img src="images/symbols_gool_hv_2.png" alt="symbol"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Column Dividers -->
+                    <div class="column-dividers">
+                        <div class="divider"></div>
+                        <div class="divider"></div>
+                        <div class="divider"></div>
+                        <div class="divider"></div>
+                        <div class="divider"></div>
+                    </div>
+                </div>
+
+                <img src="images/reel-frame.png" alt="Reel Frame" class="reel-frame">
+            </div>
+
+            <!-- Spin Button -->
+            <div class="spin-button-container">
+                <div class="spin-glow"></div>
+                <button class="spin-button" id="spinButton">
+                    <img src="images/spin-button.svg" alt="Spin" class="spin-icon">
+                </button>
+            </div>
+        </div>
+
+        <!-- Win Popup -->
+        <div class="popup-overlay" id="popupOverlay">
+            <div class="popup-content">
+                <!-- Logo in popup -->
+                <div class="popup-logo">
+                    <img src="images/logo.svg" alt="BETANDYOU">
+                </div>
+                
+                <!-- Bonus info -->
+                <div class="bonus-box">
+                    <span class="bonus-title">You win!</span>
+                    <span class="bonus-amount">450%</span>
+                    <span class="bonus-subtitle">Deposit bonus</span>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="cta-button-container">
+                    <div class="button-flare">
+                        <img src="images/flare.png" alt="flare">
+                    </div>
+                    <a href="petro.html" class="cta-button">
+                        Claim now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
